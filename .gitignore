@@ -1,0 +1,6 @@
+private/
+*.docx
+*.pdf
+*.local.md
+.env
+.DS_Store
