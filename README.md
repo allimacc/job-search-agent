@@ -53,7 +53,7 @@ From my own search: **12 daily runs, 70 leads delivered, 9 applications**, each 
 
 ## About me
 
-I'm Allison Hansen, a data and analytics professional with 20 years in nonprofit and advocacy organizations. I built this during my own job search to spend less time scrolling job boards and more time on applications that fit. [LinkedIn](https://www.linkedin.com/in/allison-hansen)
+I'm a data and analytics professional with 20 years in nonprofit and advocacy organizations. I built this during my own job search to spend less time scrolling job boards and more time on applications that fit. [LinkedIn](https://www.linkedin.com/in/allison-hansen)
 
 ## License
 
